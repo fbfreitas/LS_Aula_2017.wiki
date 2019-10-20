@@ -1,17 +1,19 @@
 # Better Book Bundle Builder API documentation
 
-The base part of the URI path for the bundles API is `/b4/api`
+The base part of the URI path for the bundles API is `/api`
 
 The following sections describe each API endpoint.
 
 ## Obtain all bundles
 
 - Request:
-  
+  - Method:
+  - Path: 
+  -  Body: 
 - Response:
   - Success:
-    - Status code: 200
-    - Content-Type: application/json
+    - Status code: 
+    - Content-Type: 
     - Body example:
 
     ```json
@@ -31,21 +33,31 @@ The following sections describe each API endpoint.
         ]
       }
     ```
+-Errors
+### Status Code - 
+
+- Body:
+
+  ```json
+      {
+        "error":,
+        "uri": ,
+      }
+  ```
 
 ---
 
 ## Obtain a specific bundle
 
 - Request:
-  - Method: GET
-  - Path: `/bundles/:id`
+  - Method:
+  - Path: 
     - Path parameters:
-      - id - The bundle identifier
-  - Body: none
+  - Body:
 - Response:
   - Success:
-    - Status code: 200
-    - Content-Type: application/json
+    - Status code: 
+    - Content-Type:
     - Body:
  
     ```json
@@ -61,17 +73,25 @@ The following sections describe each API endpoint.
         }
     ```
 
-  - Errors:
-    - 400 and 404 (see Common Error Handling section)
+ - Errors:
+ ### Status Code - 
 
+- Body:
+
+  ```json
+      {
+        "error":,
+        "uri": ,
+      }
+  ```
 ---
 
 ## Create a Bundle
 
 - Request:
-  - Method: POST
-  - Path: `/bundles`
-  - Content-Type: application/json
+  - Method:
+  - Path: 
+  - Content-Type: 
   - Body:
 
 ```json
@@ -84,29 +104,39 @@ The following sections describe each API endpoint.
 
 - Response:
   - Success:
-    - Status code: 201
+    - Status code:
     - Headers:
-      - Location: `/b4/api/bundles/2`
-    - Content-Type: application/json
+      - Location: 
+    - Content-Type: 
     - Body example:
  
     ```json
       {
-        "status" : "Bundle create",
-        "uri": `/b4/api/bundles/2`
+        "status" : ,
+        "uri": 
       }
     ```
-  
+ - Errors:
+ ### Status Code - 
+
+- Body:
+
+  ```json
+      {
+        "error":,
+        "uri": ,
+      }
+  ```
 ---
 
 ## Update a Bundle
 
 - Request:
-  - Method: PUT
-  - Path: `/bundles/:id`
+  - Method: 
+  - Path: 
     - Path parameters:
-      - id - The bundle identifier
-  - Content-Type: application/json
+      - id -
+  - Content-Type: 
   - Body:
 
 ```json
@@ -119,36 +149,45 @@ The following sections describe each API endpoint.
 
 - Response:
   - Success:
-    - Status code: 200
-    - Content-Type: application/json
+    - Status code:
+    - Content-Type:
     - Body example:
  
     ```json
       {
-        "status" : "Bundle updated",
-        "uri": `/b4/api/bundles/2`
+        "status" : ,
+        "uri": 
       }
     ```
 
-  - Errors:
-    - 400 and 404 (see Common Error Handling section)
-  
+   - Errors:
+ ### Status Code - 
+
+- Body:
+
+  ```json
+      {
+        "error":,
+        "uri": ,
+      }
+  ```
+
 ---
 
 ## Delete a Bundle
 
 - Request:
-  - Method: DELETE
-  - Path: `/bundles/:id`
+  - Method: 
+  - Path: 
     - Path parameters:
-      - id - The bundle identifier
-  - Content-Type: application/json
+      - x - 
+  - Content-Type: 
   - Body: none
 
 - Response:
   - Success:
-    - Status code: 200
-    - Content-Type: application/json
+    - Status code:
+    - Content-Type:
     - Body example:
  
     ```json
@@ -158,8 +197,17 @@ The following sections describe each API endpoint.
       }
     ```
 
-  - Errors:
-    - 404 (see Common Error Handling section)
+   - Errors:
+ ### Status Code - 
+
+- Body:
+
+  ```json
+      {
+        "error":,
+        "uri": ,
+      }
+  ```
   
 ---
 
@@ -167,59 +215,36 @@ The following sections describe each API endpoint.
 
 - Request:
   - Method: PUT
-  - Path: `/bundles/:id/:book-id`
+  - Path: 
     - Path parameters:
-      - id - The bundle identifier
-      - book-id - The book identifier
-  - Content-Type: application/json
+      - x1 - 
+      - x2 - 
+  - Content-Type: 
   - Body: none
 
 - Response:
   - Success:
-    - Status code: 200
-    - Content-Type: application/json
+    - Status code:
+    - Content-Type: 
     - Body example:
  
     ```json
       {
-        "status" : "Book associated with a bundle deleted",
-        "uri": `/b4/api/bundles/2`
+        "status" : ,
+        "uri": 
       }
     ```
 
-  - Errors:
-    - 404 (see Common Error Handling section)
-  
+   ### Status Code - 
+
+- Body:
+
+  ```json
+      {
+        "error":,
+        "uri": ,
+      }
+  ```
 ---
 
-## Common Error Handling
 
-This section describes the error handling that is done in every endpoint that produces these erros. This is presented in a separate section to avoid repeating these descriptions wherever it applies.
-
-Every error response has an `application/json` body with the content described for each error.
-
-### 400 - Bad request
-
-Every time the request contains a URI with and invalid QueryString or a body with invalid Json content for that specific request, the response has a 400 status code with the following body:
-
-- Body:
-
-  ```json
-      {
-        "error": "Resource not found",
-        "uri": "/b4/api/budled/notfoundbundle",
-      }
-  ```
-
-### 404 - Not found
-
-Every time the request contains a URI for a resource not managed by the API, the response has a 404 status code with the following body.
-
-- Body:
-
-  ```json
-      {
-        "error": "Resource not found",
-        "uri": "/b4/api/budled/notfoundbundle",
-      }
-  ```
