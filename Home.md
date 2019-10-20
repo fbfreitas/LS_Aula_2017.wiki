@@ -33,17 +33,17 @@ The following sections describe each API endpoint.
         ]
       }
     ```
--Errors
-### Status Code - 
+- Errors
+  - Status Code:
 
-- Body:
+    - Body:
 
-  ```json
-      {
-        "error":,
-        "uri": ,
-      }
-  ```
+    ```json
+       {
+         "error":,
+         "uri": 
+       }
+    ```
 
 ---
 
@@ -74,16 +74,15 @@ The following sections describe each API endpoint.
     ```
 
  - Errors:
- ### Status Code - 
+   - Status Code: 
 
-- Body:
-
-  ```json
-      {
-        "error":,
-        "uri": ,
-      }
-  ```
+     - Body:
+     ```json
+       {
+         "error":,
+         "uri": 
+       }
+     ```
 ---
 
 ## Create a Bundle
@@ -98,8 +97,7 @@ The following sections describe each API endpoint.
   {
     "name": "bundle1",
     "description": "description of bundle 1"
-  },  
-
+  }  
 ```
 
 - Response:
@@ -117,16 +115,16 @@ The following sections describe each API endpoint.
       }
     ```
  - Errors:
- ### Status Code - 
+   - Status Code: 
 
-- Body:
+   - Body:
 
-  ```json
-      {
-        "error":,
-        "uri": ,
-      }
-  ```
+     ```json
+        {
+          "error":,
+          "uri": 
+        }
+     ```
 ---
 
 ## Update a Bundle
@@ -160,17 +158,17 @@ The following sections describe each API endpoint.
       }
     ```
 
-   - Errors:
- ### Status Code - 
+- Errors:
+  - Status Code:
 
-- Body:
+    - Body:
 
-  ```json
+    ```json
       {
         "error":,
-        "uri": ,
+        "uri": 
       }
-  ```
+    ```
 
 ---
 
@@ -192,22 +190,22 @@ The following sections describe each API endpoint.
  
     ```json
       {
-        "status" : "Bundle deleted",
-        "uri": `/b4/api/bundles/2`
+        "status" : ,
+        "uri": 
       }
     ```
 
-   - Errors:
- ### Status Code - 
+- Errors:
+  - Status Code:
 
-- Body:
+    - Body:
 
-  ```json
+    ```json
       {
         "error":,
         "uri": ,
       }
-  ```
+    ```
   
 ---
 
@@ -235,16 +233,18 @@ The following sections describe each API endpoint.
       }
     ```
 
-   ### Status Code - 
+- Errors
 
-- Body:
+  - Status Code:
 
-  ```json
-      {
-        "error":,
-        "uri": ,
-      }
-  ```
+    - Body:
+
+     ```json
+       {
+          "error":,
+          "uri": ,
+       }
+     ```
 ---
 
 
